@@ -27,7 +27,7 @@
  *
  * @note Refer to the OPT3001 Ambient Light Sensor datasheet for more information regarding the sensor.
  *
- * @author
+ * @author Ryan Fuentes
  *
  */
 

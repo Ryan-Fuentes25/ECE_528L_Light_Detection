@@ -13,7 +13,7 @@
  * For more information regarding the Enhanced Universal Serial Communication Interface (eUSCI),
  * refer to the MSP432Pxx Microcontrollers Technical Reference Manual
  *
- * @author
+ * @author Ryan Fuentes
  *
  */
 
